@@ -14,7 +14,7 @@
 
 I’m **Zaid**, a developer from India building polished, practical web experiences. I enjoy turning ideas into responsive full-stack products, exploring security, and growing through open source.
 
-- **Latest launch:** [Venn Spoke](https://github.com/Cyberbadfit/Venn-Spoke) — a responsive React e-commerce storefront, now live on Vercel.
+- **Latest launch:** [LinkDrop](https://github.com/Cyberbadfit/linkdrop) — a live social media downloader with a protected server-side API integration.
 - **Working with:** modern JavaScript, responsive UI engineering, APIs, databases, and developer tooling.
 - **Always exploring:** application security, better UX, and solutions that are as usable as they are well engineered.
 
@@ -31,6 +31,13 @@ I’m **Zaid**, a developer from India building polished, practical web experien
 ## ✨ Selected work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📥 LinkDrop <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" /></h3>
+      <p>A responsive social media downloader with a server-side API integration and private API credentials.</p>
+      <p><a href="https://github.com/Cyberbadfit/linkdrop">Explore repository →</a> · <a href="https://linkdrop-livid.vercel.app/">Open live site →</a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ Nexus Hackathon 2026</h3>
@@ -62,19 +69,25 @@ I’m **Zaid**, a developer from India building polished, practical web experien
 <table>
   <tr>
     <td width="58%" valign="top">
-      <h3>🛍️ Venn Spoke <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" /></h3>
-      <p>A polished React + TypeScript storefront with 34 demo products, responsive layouts, animated cart interactions, INR checkout, a test UPI QR flow, order tracking, and an operations dashboard.</p>
-      <p><strong>Note:</strong> Payments are clearly simulated for safe testing—no real money is collected.</p>
-      <p><a href="https://github.com/Cyberbadfit/Venn-Spoke">View source →</a> · <a href="https://vennspoken.vercel.app/">Open live demo →</a></p>
+      <h3>📥 LinkDrop <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" /></h3>
+      <p>A responsive media downloader for supported social links. Its API key stays in Vercel environment variables, and the live site is deployed on Vercel.</p>
+      <p><a href="https://github.com/Cyberbadfit/linkdrop">View source →</a> · <a href="https://linkdrop-livid.vercel.app/">Open live site →</a></p>
     </td>
     <td width="42%" valign="top">
       <h4>Release checklist</h4>
       <ul>
         <li>✅ Vercel deployment online</li>
-        <li>✅ GitHub Pages build configured</li>
-        <li>✅ Mobile, tablet, and desktop UI</li>
-        <li>🛠️ Production database hardening in progress</li>
+        <li>✅ Private API credentials configured</li>
+        <li>✅ Live download API verified</li>
+        <li>✅ GitHub repository linked</li>
       </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🛍️ Venn Spoke <img src="https://img.shields.io/badge/Status-Live-22c55e?style=flat-square" alt="Live" /></h3>
+      <p>A polished React + TypeScript storefront with demo products, responsive layouts, animated cart interactions, INR checkout, a simulated UPI QR flow, order tracking, and an operations dashboard.</p>
+      <p><a href="https://github.com/Cyberbadfit/Venn-Spoke">View source →</a> · <a href="https://vennspoken.vercel.app/">Open live demo →</a></p>
     </td>
   </tr>
 </table>
